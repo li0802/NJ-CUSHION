@@ -17,3 +17,4 @@
 .env*
 *.log
 __pycache__/
+/game-assets/NewJeans音游音乐包/Haerin图/
