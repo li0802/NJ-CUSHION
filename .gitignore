@@ -1,0 +1,19 @@
+/NJ CUSHION.html
+/*.zip
+/*.sha256
+/*.md
+!/README.md
+/手机扫码.png
+/dev/*
+!/dev/webfiles.py
+!/dev/serve.py
+/预览/
+/music/
+/game-assets/labels/
+/game-assets/preview.jpg
+/game-assets/animated/*
+!/game-assets/animated/*单人像素.gif
+!/game-assets/animated/*飞行-无字.gif
+.env*
+*.log
+__pycache__/

@@ -1,0 +1,17 @@
+{
+  "name": "NJ CUSHION · 像素节拍",
+  "short_name": "NJ CUSHION",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#59cfff",
+  "theme_color": "#50c5ff",
+  "icons": [
+    {
+      "src": "game-assets/notes/Hanni_note.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}

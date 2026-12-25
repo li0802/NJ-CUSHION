@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#50c5ff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="NJ CUSHION">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="game-assets/notes/Hanni_note.png">
+  <script>if(location.protocol==='file:')location.replace('NJ%20CUSHION.html')</script>
+  <title>NJ CUSHION · 像素节拍</title>
+  <link rel="icon" href="game-assets/notes/Hanni_note.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" data-view="home">
+    <div id="scenery"></div>
+    <canvas id="world" aria-hidden="true"></canvas>
+    <div id="top"></div>
+    <section id="home" class="screen" aria-label="游戏首页">
+      <div id="cast"></div>
+      <h1><img src="art/title.png" alt="NJ CUSHION" draggable="false"></h1>
+      <div id="playBlock">
+        <button id="start" data-act="select" class="primary"><i data-icon="play"></i><span>开始游戏</span></button>
+        <div class="enterHint">PRESS ENTER</div>
+      </div>
+      <div id="corners">
+        <button class="small" data-act="help"><i data-icon="pad"></i>玩法说明</button>
+        <button class="small" data-act="records"><i data-icon="cup"></i>最佳成绩</button>
+      </div>
+    </section>
+    <section id="select" class="screen" aria-label="准备演出" hidden></section>
+    <section id="run" class="screen" aria-label="双轨演出" hidden>
+      <div id="flightLayer" aria-hidden="true"><img id="partner" class="wingGirl" alt=""><img id="lead" class="wingGirl" alt=""></div>
+      <div id="touchField" aria-label="按左右分区打击，按住长音到尾端"></div>
+      <div id="grip" aria-label="横握准备" hidden></div>
+      <button id="skipLesson" class="ordinary" data-act="skipLesson" hidden>跳过教学</button>
+      <button id="pause" class="square" data-act="pause" aria-label="暂停"><i data-icon="pause"></i></button>
+    </section>
+    <section id="results" class="screen" aria-label="演出结算" hidden></section>
+    <div id="modal" role="dialog" aria-modal="true" hidden></div>
+    <div id="toast" role="status" hidden></div>
+    <input id="file" type="file" accept="audio/*,.mp3,.flac,.wav,.ogg,.m4a,.aac,.opus" hidden>
+
+  </main>
+  <script src="scripts/assets.js"></script>
+  <script src="scripts/songs.js"></script>
+  <script src="scripts/charts.js"></script>
+  <script src="scripts/tones.js"></script>
+  <script src="scripts/sound.js"></script>
+  <script src="scripts/engine.js"></script>
+  <script src="scripts/scene.js"></script>
+  <script src="scripts/phone.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
